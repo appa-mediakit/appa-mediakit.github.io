@@ -35,3 +35,10 @@
 .hero-exl .hero-in{z-index:1}
 @media (max-width:860px){.hero-exl .hero-bg::before{width:95vw;right:-30vw;top:40px;opacity:.75}}
 @media (prefers-reduced-motion:reduce){.hero-exl .exl-shine,.hero-exl .hero-bg::before,.hero-exl::after{animation:none}}
+
+/* pieza destacada en la vitrina */
+.show-card.is-pick{border:2px solid var(--green);background:linear-gradient(180deg,rgba(13,214,168,.16),rgba(13,214,168,.03));box-shadow:0 0 0 6px rgba(13,214,168,.12),0 30px 60px -20px rgba(13,214,168,.45);padding-top:44px}
+.show-card.is-pick::before{opacity:1}
+.pick-badge{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:3;white-space:nowrap;background:var(--green);color:#06241d;font-weight:700;font-size:12px;letter-spacing:.04em;padding:6px 14px;border-radius:99px;box-shadow:0 6px 18px rgba(13,214,168,.45)}
+/* diagrama del pop-up con la pieza de Exellssior */
+.pop-diagram-lg .pd-art{background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.35)),url("assets/exl-popup.jpg") center top/cover!important}

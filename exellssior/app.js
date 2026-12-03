@@ -7,39 +7,39 @@
   // demo = pieza real que se muestra por defecto · brand = marca del ejemplo
   const FORMATS = [
     { key: 'popup', tab: 'Pop-up', name: 'Banner Pop-up', where: 'In-app · al abrir la app', w: 960, h: 1398,
-      demo: 'assets/creas/levis-popup.jpg', brand: "Levi's",
+      demo: 'exellssior/assets/exl-popup.jpg', brand: 'Exellssior',
       desc: 'Aparece al iniciar sesión y se ve apenas el usuario entra a ¡appa! Se puede segmentar por shopping y por tipo de público.',
       kpis: [['12%', 'CTR: de cada 100 impresiones, 12 terminan en clic'], ['1,23', 'exposiciones promedio por usuario']],
       warn: 'Dejá libres los <b>últimos 240 px</b> de alto: ahí la app ubica su botón de acción.' },
     { key: 'home1', tab: 'Home Principal', name: 'Banner Home Principal', where: 'In-app · inicio', w: 1240, h: 598,
-      demo: 'exellssior/assets/exl-home.jpg', brand: 'Exellssior', comm: 'Uso compartido: lo comercializan ¡appa! y los centros comerciales',
+      demo: 'exellssior/assets/exl-home1.jpg', brand: 'Exellssior', comm: 'Uso compartido: lo comercializan ¡appa! y los centros comerciales',
       desc: 'Es el primer impacto visual al abrir la aplicación, ideal para comunicaciones de alcance masivo. Segmentable por shopping y tipo de público.',
       kpis: [['68.100', 'vistas mensuales promedio por banner']] },
     { key: 'home2', tab: 'Home Secundario', name: 'Banner Home Secundario', where: 'In-app · inicio (ex Home Spot)', w: 750, h: 174,
-      demo: 'assets/creas/nueva-funcion.jpg', brand: '¡appa!', fit: 'contain', comm: 'Comercializado de forma exclusiva por ¡appa!',
+      demo: 'exellssior/assets/exl-home2.jpg', brand: 'Exellssior', comm: 'Comercializado de forma exclusiva por ¡appa!',
       desc: 'Un espacio estratégico dentro del inicio de la app para diversificar la visibilidad de tu marca con un mensaje directo.',
       kpis: [['68.100', 'vistas mensuales promedio por banner']] },
     { key: 'mall', tab: 'Perfil Shopping', name: 'Banner Perfil Shopping Principal', where: 'In-app · perfil de cada shopping', w: 686, h: 196,
-      demo: 'assets/creas/musica.jpg', brand: 'Abasto Shopping', comm: 'Uso mayoritario de los centros comerciales',
+      demo: 'exellssior/assets/exl-mall.jpg', brand: 'Exellssior', comm: 'Uso mayoritario de los centros comerciales',
       desc: 'Espacio en el perfil de cada shopping para destacar propuestas de valor, promociones exclusivas de sus locales o eventos en el lugar. Se segmenta según el público a impactar.',
       kpis: [['17', 'shoppings disponibles'], ['+1.300', 'marcas presentes']] },
     { key: 'benef', tab: 'Sección Beneficios', name: 'Banner Sección Beneficios', where: 'In-app · sección Beneficios', w: 1200, h: 610,
-      demo: 'assets/creas/byd.jpg', brand: 'BYD', comm: 'Comercializado de forma exclusiva por ¡appa!',
+      demo: 'exellssior/assets/exl-benef.jpg', brand: 'Exellssior', comm: 'Comercializado de forma exclusiva por ¡appa!',
       desc: 'Altamente recomendado para promocionar de forma segmentada programas de fidelidad y pauta segmentada, asegurando que llegue al público objetivo.',
       kpis: [['8 de 10', 'usuarios eligen ver promociones con anticipación']] },
     { key: 'desc', tab: 'Sección Descuentos', name: 'Banner Sección Descuentos', where: 'In-app · sección Descuentos', w: 1200, h: 610,
-      demo: 'assets/creas/xterra.jpg', brand: 'Xterra', comm: 'Comercializado de forma exclusiva por ¡appa!',
+      demo: 'exellssior/assets/exl-desc.jpg', brand: 'Exellssior', comm: 'Comercializado de forma exclusiva por ¡appa!',
       desc: 'Tu marca arriba de todo en el listado de descuentos con ¡appa! Altamente recomendado para pauta segmentada.',
       kpis: [['+130%', 'gastan los usuarios con ¡appa!']] },
     { key: 'parking', tab: 'Touch Point', name: 'Banner Parking · Touch Point', where: 'In-app · salida del estacionamiento', w: 694, h: 870,
-      demo: 'exellssior/assets/exl-touchpoint.jpg', brand: 'Exellssior', comm: 'Comercializado de forma exclusiva por ¡appa!',
+      demo: 'exellssior/assets/exl-parking.jpg', brand: 'Exellssior', comm: 'Comercializado de forma exclusiva por ¡appa!',
       desc: 'Aparece en la pantalla “¡Gracias por tu visita!”, cuando el usuario termina de pagar su ticket de estacionamiento. Aprovecha un alto tráfico de usuarios y genera una alta tasa de conversión.',
       kpis: [['~322.000', 'impresiones potenciales por mes'], ['~10.700', 'impresiones por día'], ['Todos', 'los shoppings operados con ¡appa!']] },
     { key: 'push', tab: 'Notificación Push', name: 'Notificación Push', where: 'Fuera de la app · pantalla del celular', w: 0, h: 0, text: true,
       desc: 'Llega directo a la pantalla del celular, aunque el usuario no tenga la app abierta. Envíos a bases micro-segmentadas: hasta 30 caracteres de título y 90 de mensaje.',
       kpis: [['80%', 'tasa de entrega a los dispositivos'], ['450k → 16k', 'segmentación a medida']] },
     { key: 'mail', tab: 'Mailing', name: 'Mailing', where: 'Fuera de la app · casilla de correo', w: 660, h: 0,
-      demo: 'assets/creas/lidherma.jpg', brand: 'Lidherma',
+      demo: 'exellssior/assets/exl-mail.jpg', brand: 'Exellssior',
       desc: 'Envíos a usuarios de ¡appa! micro-segmentados por sus últimas transacciones. Ej.: usuarios que compraron en el shopping DOT en los últimos 3 meses.',
       kpis: [['6,89%', 'CTOR: de quienes abren el mail, hacen clic']] }
   ];
@@ -55,8 +55,8 @@
   ];
   // Textos reales de notificaciones enviadas por ¡appa!
   const PUSH_DEMO = {
-    t: '¿Te tiro un tip?',
-    b: 'Super Miércoles Santander 🥳 Corré a tu shopping y aprovechá hasta 35% de ahorro.'
+    t: 'Tu auto, como nuevo ✨',
+    b: 'Car detailing premium en tu shopping. Dejalo en buenas manos mientras disfrutás.'
   };
 
   const state = { pieces: {}, fmt: 'popup', guide: true, pushT: '', pushB: '' };
@@ -200,7 +200,7 @@
     mail() {
       return `<div class="scr ui-scr">${SB()}<div class="ui ui-white ui-mail">
         <div class="mx-nav"><span class="ui-back">${svg.back}</span><span>Recibidos</span></div>
-        <h6 class="mx-subj">Especial San Valentín 💚</h6>
+        <h6 class="mx-subj">Tu auto merece brillo de showroom ✨</h6>
         <div class="mx-from"><img src="assets/img/app-icon.png" alt=""><div><b>¡appa!</b><small>para mí</small></div><span>12 feb</span></div>
         <div class="mx-body"><div class="mx-wrap"><img class="mx-logo" src="assets/img/logo-appa-mono-white.png" alt="¡appa!">
           ${R('mail', '620/733', 'mail-slot')}
@@ -225,7 +225,7 @@
       <label class="toggle"><input type="checkbox" id="guideChk" ${state.guide ? 'checked' : ''}> Mostrar zona reservada del botón</label>`;
     if (f.key === 'push') extra = `<div class="notif-zoom"><small>Vista ampliada</small>${notifCard(state.pushT || PUSH_DEMO.t, state.pushB || PUSH_DEMO.b, 'ahora', 'big')}</div>`;
     const mine = !!state.pieces[f.key];
-    const ex = f.text ? '<span class="ex-tag">Notificación real de ¡appa!</span>' : `<span class="ex-tag ${mine ? 'ex-mine' : ''}">${mine ? 'Vista previa con tu pieza' : `${f.brand === 'Exellssior' ? 'Propuesta · Exellssior' : `Campaña real · ${esc(f.brand)}`}`}</span>`;
+    const ex = f.text ? '<span class="ex-tag">Propuesta · Exellssior</span>' : `<span class="ex-tag ${mine ? 'ex-mine' : ''}">${mine ? 'Vista previa con tu pieza' : 'Propuesta · Exellssior'}</span>`;
     $('#fmtInfo').innerHTML = `${ex}<span class="fmt-where">${f.where}</span><h3>${f.name}</h3>${f.comm ? `<span class="fmt-comm">${f.comm}</span>` : ''}<p>${f.desc}</p>
       ${f.text ? '<div class="fmt-size">30 + 90 <small>caracteres de título y mensaje</small></div>' : `<div class="fmt-size">${sizeTxt(f)} <small>medida de la pieza</small></div>`}
       ${kp ? `<div class="fmt-kpis">${kp}</div>` : ''}${extra}`;
@@ -342,15 +342,15 @@
   // ---------- vitrina de formatos (mismas pantallas que el simulador) ----------
   function renderShowcase() {
     const ITEMS = [
-      ['home1', 'Banner Home Principal', 'in'], ['home2', 'Banner Home Secundario', 'in'], ['mall', 'Banner Perfil Shopping', 'in'],
-      ['benef', 'Sección Beneficios', 'in'], ['desc', 'Sección Descuentos', 'in'], ['parking', 'Touch Point Parking', 'in'],
+      ['parking', 'Touch Point Parking', 'in'], ['home1', 'Banner Home Principal', 'in'], ['home2', 'Banner Home Secundario', 'in'], ['mall', 'Banner Perfil Shopping', 'in'],
+      ['benef', 'Sección Beneficios', 'in'], ['desc', 'Sección Descuentos', 'in'],
       ['popup', 'Pop-up', 'in'], ['push', 'Notificación Push', 'out'], ['mail', 'Mailing', 'out']
     ];
     const rail = $('#showRail');
     rail.innerHTML = ITEMS.map(([k, label, g], i) => {
       const scr = screenFor[k], html = scr === 'home' ? SCREENS.home(k) : SCREENS[scr]();
       const f = fmtBy(k);
-      return `<article class="show-card" data-g="${g}" style="--i:${i}">
+      return `<article class="show-card${k === 'parking' ? ' is-pick' : ''}" data-g="${g}" style="--i:${i}">${k === 'parking' ? '<span class="pick-badge">★ La pieza para Exellssior</span>' : ''}
         <div class="show-phone"><div class="phone">${html}</div></div>
         <div class="show-meta"><span class="show-tag ${g}">${g === 'in' ? 'In-app' : 'Fuera de la app'}</span>
           <h4>${label}</h4><p>${f.text ? 'Título + mensaje' : sizeTxt(f)}${f.brand ? ` · ${esc(f.brand)}` : ''}</p></div>
