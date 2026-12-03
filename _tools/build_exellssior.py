@@ -34,7 +34,10 @@ html = rep(html, [
 ], 'index.html')
 html = re.sub(r'href="#([\w-]+)"', r'href="exellssior/#\1"', html)
 html = html.replace('<textPath href="exellssior/#circ">', '<textPath href="#circ">')
-html = re.sub(r'src="app\.js(\?v=\d+)?"', lambda m: f'src="exellssior/app.js{m.group(1) or ""}"', html)
+import time
+STAMP = time.strftime('%Y%m%d%H%M%S')
+html = re.sub(r'src="app\.js(\?v=\d+)?"', f'src="exellssior/app.js?v={STAMP}"', html)
+html = re.sub(r'exellssior/exl\.css\?v=\d+', f'exellssior/exl.css?v={STAMP}', html)
 
 js = (ROOT / 'app.js').read_text()
 js = rep(js, [
