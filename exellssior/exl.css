@@ -1,0 +1,11 @@
+/* Copia brandeada Exellssior × ¡appa! — negro/plata de Exellssior con acento verde ¡appa! */
+.hero-exl .hero-bg{background:radial-gradient(900px 600px at 85% 30%,rgba(13,214,168,.38),transparent 60%),radial-gradient(800px 600px at 0% 0%,rgba(210,215,220,.14),transparent 60%),linear-gradient(160deg,#050505 0%,#0d0f0f 55%,#0c2e27 100%)}
+.exl-lock{display:flex;align-items:center;gap:26px;margin-bottom:30px}
+.exl-logo{height:92px;width:auto;filter:drop-shadow(0 6px 22px rgba(255,255,255,.12))}
+.exl-x{font-size:34px;font-weight:300;color:#9aa5a2}
+.exl-appa{height:40px;width:auto}
+.hero-exl .pill{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.22);color:#e3e8e6}
+.exl-h1{font-size:clamp(38px,4.3vw,60px)!important;line-height:1.02!important;margin:20px 0 22px!important}
+.exl-h1 .light{font-size:1em!important}
+.hero-exl .hero-lead strong{color:#fff}
+@media (max-width:560px){.exl-logo{height:64px}.exl-appa{height:28px}.exl-lock{gap:16px}}
