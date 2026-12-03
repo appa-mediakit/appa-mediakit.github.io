@@ -17,7 +17,7 @@ html = rep(html, [
     ('<title>¡appa! Media Kit</title>', '<title>Exellssior × ¡appa! · Propuesta</title>'),
     ('<meta property="og:title" content="¡appa! Media Kit">', '<meta property="og:title" content="Exellssior × ¡appa! · Propuesta">'),
     ('content="https://appa-mediakit.github.io/"', 'content="https://appa-mediakit.github.io/exellssior/"'),
-    ('</head>', '<link rel="stylesheet" href="exellssior/exl.css?v=6">\n</head>'),
+    ('</head>', '<link rel="stylesheet" href="exellssior/exl.css?v=9">\n</head>'),
     ('<section class="hero" id="inicio">\n  <div class="hero-bg" aria-hidden="true"></div>', '<section class="hero hero-exl" id="inicio">\n  <div class="hero-bg" aria-hidden="true"></div>\n  <div class="exl-reflect" aria-hidden="true"></div><div class="exl-shine" aria-hidden="true"></div>'),
     ('      <span class="pill pill-green">Media Kit · ¡appa! ADS</span>\n      <h1>MÁS QUE ADS:<br><span class="light">todo el ecosistema</span> <img class="inline-logo" src="assets/img/logo-appa-white.png" alt="¡appa!"></h1>\n      <p class="hero-lead"><strong>No es solo visibilidad.</strong> Te ayudamos a <b>vender</b>, <b>fidelizar</b>, <b>regalar</b> y <b>conocer</b> a tus clientes, justo cuando están en el shopping.</p>',
      f'''      <div class="exl-lock"><img src="{A}logo-exellssior.png" alt="Exellssior" class="exl-logo"><span class="exl-x">×</span><img src="assets/img/logo-appa-white.png" alt="¡appa!" class="exl-appa"></div>

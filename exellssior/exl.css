@@ -10,18 +10,28 @@
 .hero-exl .hero-lead strong{color:#fff}
 @media (max-width:560px){.exl-logo{height:64px}.exl-appa{height:28px}.exl-lock{gap:16px}}
 
-/* espuma en la esquina + piso mojado con brillo (inspiración car detailing) */
+/* espuma realista en la esquina + piso de showroom con brillo */
 .hero-exl{isolation:isolate}
-.hero-exl .hero-bg::before{content:"";position:absolute;right:0;top:72px;width:min(720px,52vw);aspect-ratio:900/700;background:url("assets/foam-corner.svg") right top/contain no-repeat;opacity:.9;filter:drop-shadow(0 10px 30px rgba(0,0,0,.45));animation:foamIn 1.4s cubic-bezier(.2,.8,.2,1) both}
-.hero-exl .hero-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;border:0;border-radius:0;width:auto;top:auto;
+.hero-exl .hero-bg::before{content:"";position:absolute;right:0;top:20px;width:min(900px,60vw);aspect-ratio:1400/1100;background:url("assets/foam-corner.png") right top/contain no-repeat;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 110px);mask-image:linear-gradient(180deg,transparent 0,#000 110px);filter:drop-shadow(0 18px 40px rgba(0,0,0,.5)) brightness(1.03);animation:foamIn 1.6s cubic-bezier(.2,.8,.2,1) both,foamBreath 9s ease-in-out 1.6s infinite;transform-origin:100% 0}
+/* piso: superficie oscura brillante con reflejos de luces */
+.hero-exl .hero-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;top:auto;width:auto;height:24%;border:0;border-radius:0;
   background:
-   radial-gradient(60% 30% at 70% 100%,rgba(13,214,168,.35),transparent 70%),
-   linear-gradient(180deg,transparent 0%,rgba(255,255,255,.05) 40%,rgba(255,255,255,.10) 41%,rgba(0,0,0,.35) 42%,rgba(0,0,0,.65) 100%);
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
-.hero-exl .exl-shine{position:absolute;left:-30%;bottom:22%;width:60%;height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);filter:blur(.5px);box-shadow:0 0 18px 4px rgba(255,255,255,.35);animation:shine2 6s ease-in-out infinite;z-index:0;pointer-events:none}
-.hero-exl .exl-reflect{position:absolute;left:0;right:0;bottom:0;height:22%;background:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 40px,rgba(255,255,255,.035) 40px 42px);-webkit-mask-image:linear-gradient(180deg,transparent,#000);mask-image:linear-gradient(180deg,transparent,#000);pointer-events:none}
-@keyframes foamIn{from{opacity:0;transform:translate(40px,-30px) scale(.95)}}
-@keyframes shine2{0%{transform:translateX(0);opacity:0}15%{opacity:1}60%{transform:translateX(220%);opacity:.9}75%,100%{transform:translateX(260%);opacity:0}}
+   radial-gradient(45% 40% at 72% 100%,rgba(13,214,168,.42),transparent 70%),
+   radial-gradient(30% 22% at 28% 100%,rgba(255,255,255,.10),transparent 70%),
+   linear-gradient(180deg,transparent 0%,rgba(255,255,255,.04) 30%,rgba(255,255,255,.16) 31.5%,rgba(255,255,255,0) 34%,rgba(0,0,0,.45) 60%,rgba(0,0,0,.75) 100%)}
+.hero-exl .exl-reflect{position:absolute;left:0;right:0;bottom:0;height:25%;pointer-events:none;
+  background:repeating-linear-gradient(90deg,transparent 0 120px,rgba(255,255,255,.06) 120px 124px,transparent 124px 260px);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 40%,transparent);mask-image:linear-gradient(180deg,transparent,#000 40%,transparent);filter:blur(1px)}
+.hero-exl .exl-shine{position:absolute;left:-40%;bottom:16.5%;width:55%;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);box-shadow:0 0 24px 6px rgba(255,255,255,.35),0 0 60px 10px rgba(13,214,168,.25);animation:shine2 7s ease-in-out infinite;pointer-events:none}
+/* barrido de luz diagonal, tipo reflejo sobre pintura */
+.hero-exl::after{content:"";position:absolute;inset:-20% auto -20% -30%;width:28%;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.07) 48%,rgba(255,255,255,.14) 50%,rgba(255,255,255,.07) 52%,transparent 70%);transform:skewX(-14deg);animation:sweep 9s ease-in-out 2s infinite;pointer-events:none;z-index:0}
+.exl-logo{filter:drop-shadow(0 0 18px rgba(255,255,255,.25)) drop-shadow(0 6px 22px rgba(0,0,0,.6))!important}
+.exl-h1{background:linear-gradient(100deg,#fff 0%,#fff 40%,#cfd6d9 55%,#fff 70%);-webkit-background-clip:text;background-clip:text}
+.exl-h1 .g{-webkit-text-fill-color:var(--green)}
+@keyframes foamIn{from{opacity:0;transform:translate(60px,-40px) scale(.94)}}
+@keyframes foamBreath{50%{transform:scale(1.015)}}
+@keyframes shine2{0%{transform:translateX(0);opacity:0}15%{opacity:1}60%{transform:translateX(240%);opacity:.9}75%,100%{transform:translateX(280%);opacity:0}}
+@keyframes sweep{0%{left:-30%}45%,100%{left:120%}}
 .hero-exl .hero-in{z-index:1}
-@media (max-width:860px){.hero-exl .hero-bg::before{width:90vw;right:-30vw;top:-20px;opacity:.65}}
-@media (prefers-reduced-motion:reduce){.hero-exl .exl-shine,.hero-exl .hero-bg::before{animation:none}}
+@media (max-width:860px){.hero-exl .hero-bg::before{width:95vw;right:-30vw;top:40px;opacity:.75}}
+@media (prefers-reduced-motion:reduce){.hero-exl .exl-shine,.hero-exl .hero-bg::before,.hero-exl::after{animation:none}}
