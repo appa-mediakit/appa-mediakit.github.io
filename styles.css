@@ -909,3 +909,13 @@ a.eco-i{color:inherit}
 .scr .batt{width:7.4cqw;height:3.7cqw;border-radius:1.2cqw;padding:.4cqw;border-width:.45cqw}
 .scr .batt::after{right:-1.3cqw;top:1cqw;width:.6cqw;height:1.2cqw}
 .ui{inset:14.8cqw 0 0}
+
+/* touch point (v10): proporcional al celular y equilibrado */
+.tp{padding:16cqw 0 0;justify-content:flex-start}
+.tp h5{font-size:5.2cqw;font-weight:700;margin-top:4cqw}
+.tp p{font-size:3.4cqw;line-height:1.4;max-width:78%;margin:1.6cqw 0 3.6cqw;color:#777}
+.tp .time{font-size:4.2cqw;padding:2cqw 5.4cqw;box-shadow:0 1cqw 4cqw rgba(0,0,0,.12)}
+.bn-tp{width:80%;margin-top:6cqw;border-radius:4cqw}
+.tp .slot.hl{box-shadow:0 2cqw 7cqw rgba(0,0,0,.16)}
+.tp .acept{width:80%;margin-top:6cqw;padding:3.6cqw 0;font-size:4.2cqw;border-radius:99px}
+.tp{justify-content:center;padding:14cqw 0 10cqw}

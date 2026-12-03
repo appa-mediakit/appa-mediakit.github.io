@@ -32,7 +32,7 @@
       desc: 'Tu marca arriba de todo en el listado de descuentos con ¡appa! Altamente recomendado para pauta segmentada.',
       kpis: [['+130%', 'gastan los usuarios con ¡appa!']] },
     { key: 'parking', tab: 'Touch Point', name: 'Banner Parking · Touch Point', where: 'In-app · salida del estacionamiento', w: 694, h: 870,
-      demo: 'assets/creas/lidherma.jpg', brand: 'Lidherma', comm: 'Comercializado de forma exclusiva por ¡appa!',
+      demo: 'assets/creas/lidherma-tp.jpg', brand: 'Lidherma', comm: 'Comercializado de forma exclusiva por ¡appa!',
       desc: 'Aparece en la pantalla “¡Gracias por tu visita!”, cuando el usuario termina de pagar su ticket de estacionamiento. Aprovecha un alto tráfico de usuarios y genera una alta tasa de conversión.',
       kpis: [['~322.000', 'impresiones potenciales por mes'], ['~10.700', 'impresiones por día'], ['Todos', 'los shoppings operados con ¡appa!']] },
     { key: 'push', tab: 'Notificación Push', name: 'Notificación Push', where: 'Fuera de la app · pantalla del celular', w: 0, h: 0, text: true,

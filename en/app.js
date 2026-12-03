@@ -32,7 +32,7 @@
       desc: 'Your brand at the very top of the ¡appa! discounts list. Highly recommended for targeted ads.',
       kpis: [['+130%', 'more spend by ¡appa! users']] },
     { key: 'parking', tab: 'Touch Point', name: 'Parking Banner · Touch Point', where: 'In-app · parking exit', w: 694, h: 870,
-      demo: 'assets/creas/lidherma.jpg', brand: 'Lidherma', comm: 'Sold exclusively by ¡appa!',
+      demo: 'assets/creas/lidherma-tp.jpg', brand: 'Lidherma', comm: 'Sold exclusively by ¡appa!',
       desc: 'Shows on the “Thanks for your visit!” screen, right after the user pays for parking. It taps into high user traffic and drives a high conversion rate.',
       kpis: [['~322,000', 'potential impressions per month'], ['~10,700', 'impressions per day'], ['All', 'malls operated with ¡appa!']] },
     { key: 'push', tab: 'Push Notification', name: 'Push Notification', where: 'Outside the app · phone screen', w: 0, h: 0, text: true,
