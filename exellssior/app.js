@@ -55,8 +55,8 @@
   ];
   // Textos reales de notificaciones enviadas por ¡appa!
   const PUSH_DEMO = {
-    t: 'Tu auto, como nuevo ✨',
-    b: 'Car detailing premium en tu shopping. Dejalo en buenas manos mientras disfrutás.'
+    t: 'Dejá tu auto en buenas manos',
+    b: 'Car detailing premium mientras disfrutás del shopping. Limpieza, brillo y detalle ✨'
   };
 
   const state = { pieces: {}, fmt: 'popup', guide: true, pushT: '', pushB: '' };
@@ -200,7 +200,7 @@
     mail() {
       return `<div class="scr ui-scr">${SB()}<div class="ui ui-white ui-mail">
         <div class="mx-nav"><span class="ui-back">${svg.back}</span><span>Recibidos</span></div>
-        <h6 class="mx-subj">Tu auto merece brillo de showroom ✨</h6>
+        <h6 class="mx-subj">Dejá tu auto en buenas manos ✨</h6>
         <div class="mx-from"><img src="assets/img/app-icon.png" alt=""><div><b>¡appa!</b><small>para mí</small></div><span>12 feb</span></div>
         <div class="mx-body"><div class="mx-wrap"><img class="mx-logo" src="assets/img/logo-appa-mono-white.png" alt="¡appa!">
           ${R('mail', '620/733', 'mail-slot')}
@@ -350,7 +350,7 @@
     rail.innerHTML = ITEMS.map(([k, label, g], i) => {
       const scr = screenFor[k], html = scr === 'home' ? SCREENS.home(k) : SCREENS[scr]();
       const f = fmtBy(k);
-      return `<article class="show-card${k === 'parking' ? ' is-pick' : ''}" data-g="${g}" style="--i:${i}">${k === 'parking' ? '<span class="pick-badge">★ La pieza para Exellssior</span>' : ''}
+      return `<article class="show-card${k === 'parking' ? ' is-pick' : ''}" data-g="${g}" style="--i:${i}">${k === 'parking' ? '<span class="pick-badge">★</span>' : ''}
         <div class="show-phone"><div class="phone">${html}</div></div>
         <div class="show-meta"><span class="show-tag ${g}">${g === 'in' ? 'In-app' : 'Fuera de la app'}</span>
           <h4>${label}</h4><p>${f.text ? 'Título + mensaje' : sizeTxt(f)}${f.brand ? ` · ${esc(f.brand)}` : ''}</p></div>

@@ -18,7 +18,7 @@ const P = {
     <div class="f" style="background:linear-gradient(180deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.45) 42%,rgba(0,0,0,.25) 62%,rgba(0,0,0,.95) 83%,#000 100%)"></div>
     <div style="position:absolute;left:0;right:0;top:0;height:1158px;padding:90px 80px 70px;display:flex;flex-direction:column;align-items:center;text-align:center">
       ${logo(150)}
-      <div class="h" style="font-size:96px;margin-top:70px">Tu auto,<br><span>como nuevo.</span></div>
+      <div class="h" style="font-size:78px;margin-top:70px">Dejá tu auto<br><span>en buenas manos</span></div>
       <div style="font-size:34px;font-weight:300;margin-top:26px;color:#e8ecee">Car detailing premium<br>mientras disfrutás del shopping.</div>
       <div class="k" style="font-size:24px;margin-top:auto">Limpieza · Brillo · Detalle</div>
     </div>`],
@@ -36,7 +36,7 @@ const P = {
     <div class="f" style="background:linear-gradient(90deg,#050505 48%,rgba(5,5,5,0) 85%)"></div>
     <div style="position:absolute;inset:0;padding:0 30px;display:flex;align-items:center;gap:26px">
       ${logo(84)}
-      <div><div class="h" style="font-size:30px">Brillo de showroom</div><div class="k" style="font-size:12px;margin-top:8px">Car Detailing Premium</div></div>
+      <div><div class="h" style="font-size:24px">Dejá tu auto <span>en buenas manos</span></div><div class="k" style="font-size:12px;margin-top:8px">Car Detailing Premium</div></div>
       <span class="btn" style="font-size:14px;padding:11px 20px;margin-left:auto">Reservá</span>
     </div>`],
   mall: [686, 196, `
@@ -44,7 +44,7 @@ const P = {
     <div class="f" style="background:linear-gradient(90deg,#050505 46%,rgba(5,5,5,.2) 85%)"></div>
     <div style="position:absolute;inset:0;padding:0 28px;display:flex;align-items:center;gap:22px">
       ${logo(92)}
-      <div><div class="h" style="font-size:27px">Detailing premium<br><span>en el shopping</span></div><span class="btn" style="font-size:12px;padding:8px 16px;margin-top:12px">Conocé más</span></div>
+      <div><div class="h" style="font-size:27px">Dejá tu auto<br><span>en buenas manos</span></div><span class="btn" style="font-size:12px;padding:8px 16px;margin-top:12px">Conocé más</span></div>
     </div>`],
   benef: [1200, 610, `
     <div class="bg" style="inset:0;background-image:url(${A}interior.jpg);background-position:50% 40%;left:40%"></div>
@@ -52,16 +52,17 @@ const P = {
     <div style="position:absolute;left:70px;top:0;bottom:0;width:620px;display:flex;flex-direction:column;justify-content:center">
       <div style="align-self:flex-start">${logo(88)}</div>
       <span class="tag" style="font-size:16px;padding:9px 20px;margin-top:34px;align-self:flex-start">Beneficio exclusivo ¡appa!</span>
-      <div class="h" style="font-size:58px;margin-top:22px">Interior impecable,<br><span>detalle extremo.</span></div>
-      <div style="margin-top:34px"><span class="btn" style="font-size:18px;padding:15px 32px">Ver beneficio</span></div>
+      <div class="h" style="font-size:58px;margin-top:22px">Dejá tu auto<br><span>en buenas manos</span></div>
+      <div style="font-size:24px;font-weight:300;margin-top:14px;color:#e8ecee">mientras disfrutás del shopping.</div>
+      <div style="margin-top:30px"><span class="btn" style="font-size:18px;padding:15px 32px">Ver beneficio</span></div>
     </div>`],
   desc: [1200, 610, `
     <div class="bg" style="inset:0;left:38%;background-image:url(${A}truck.jpg);background-position:50% 55%"></div>
     <div class="f" style="background:linear-gradient(90deg,#050505 40%,rgba(5,5,5,.6) 58%,rgba(5,5,5,0) 85%)"></div>
     <div style="position:absolute;left:70px;top:0;bottom:0;width:640px;display:flex;flex-direction:column;justify-content:center">
       <div style="align-self:flex-start">${logo(88)}</div>
-      <div class="h" style="font-size:60px;margin-top:36px">Descuento en<br><span>car detailing premium</span></div>
-      <div class="k" style="font-size:15px;margin-top:22px">Limpieza · Brillo · Detalle</div>
+      <div class="h" style="font-size:60px;margin-top:36px">Dejá tu auto<br><span>en buenas manos</span></div>
+      <div style="font-size:24px;font-weight:300;margin-top:14px;color:#e8ecee">Car detailing premium con descuento ¡appa!</div>
       <div style="margin-top:32px"><span class="btn" style="font-size:18px;padding:15px 32px">Ver descuento</span></div>
     </div>`],
   parking: [694, 870, `
@@ -79,8 +80,8 @@ const P = {
     <div class="f" style="background:linear-gradient(180deg,#050505 38%,rgba(5,5,5,.3) 60%,rgba(5,5,5,.85) 100%)"></div>
     <div style="position:absolute;inset:0;padding:48px 44px;display:flex;flex-direction:column;align-items:center;text-align:center">
       ${logo(92)}
-      <div class="h" style="font-size:44px;margin-top:30px">Tu auto merece<br><span>brillo de showroom</span></div>
-      <div style="font-size:19px;font-weight:300;margin-top:12px;color:#e8ecee">Car detailing premium en tu shopping.</div>
+      <div class="h" style="font-size:46px;margin-top:30px">Dejá tu auto<br><span>en buenas manos</span></div>
+      <div style="font-size:19px;font-weight:300;margin-top:12px;color:#e8ecee">mientras disfrutás del shopping.</div>
       <div style="margin-top:auto"><span class="btn" style="font-size:17px;padding:15px 34px">Reservá tu turno</span></div>
     </div>`],
 };

@@ -50,14 +50,14 @@ js = rep(js, [
     ("demo: 'assets/creas/lidherma-tp.jpg', brand: 'Lidherma'", f"demo: '{A}exl-parking.jpg', brand: 'Exellssior'"),
     ("demo: 'assets/creas/lidherma.jpg', brand: 'Lidherma',", f"demo: '{A}exl-mail.jpg', brand: 'Exellssior',"),
     ("    t: '¿Te tiro un tip?',\n    b: 'Super Miércoles Santander 🥳 Corré a tu shopping y aprovechá hasta 35% de ahorro.'",
-     "    t: 'Tu auto, como nuevo ✨',\n    b: 'Car detailing premium en tu shopping. Dejalo en buenas manos mientras disfrutás.'"),
-    ('<h6 class="mx-subj">Especial San Valentín 💚</h6>', '<h6 class="mx-subj">Tu auto merece brillo de showroom ✨</h6>'),
+     "    t: 'Dejá tu auto en buenas manos',\n    b: 'Car detailing premium mientras disfrutás del shopping. Limpieza, brillo y detalle ✨'"),
+    ('<h6 class="mx-subj">Especial San Valentín 💚</h6>', '<h6 class="mx-subj">Dejá tu auto en buenas manos ✨</h6>'),
     ("'<span class=\"ex-tag\">Notificación real de ¡appa!</span>'", "'<span class=\"ex-tag\">Propuesta · Exellssior</span>'"),
     ("`Campaña real · ${esc(f.brand)}`", "'Propuesta · Exellssior'"),
     # vitrina: Touch Point primero y destacado como «la pieza para vos»
     ("      ['home1', 'Banner Home Principal', 'in'], ['home2', 'Banner Home Secundario', 'in'], ['mall', 'Banner Perfil Shopping', 'in'],\n      ['benef', 'Sección Beneficios', 'in'], ['desc', 'Sección Descuentos', 'in'], ['parking', 'Touch Point Parking', 'in'],",
      "      ['parking', 'Touch Point Parking', 'in'], ['home1', 'Banner Home Principal', 'in'], ['home2', 'Banner Home Secundario', 'in'], ['mall', 'Banner Perfil Shopping', 'in'],\n      ['benef', 'Sección Beneficios', 'in'], ['desc', 'Sección Descuentos', 'in'],"),
-    ('return `<article class="show-card" data-g="${g}" style="--i:${i}">', 'return `<article class="show-card${k === \'parking\' ? \' is-pick\' : \'\'}" data-g="${g}" style="--i:${i}">${k === \'parking\' ? \'<span class="pick-badge">★ La pieza para Exellssior</span>\' : \'\'}'),
+    ('return `<article class="show-card" data-g="${g}" style="--i:${i}">', 'return `<article class="show-card${k === \'parking\' ? \' is-pick\' : \'\'}" data-g="${g}" style="--i:${i}">${k === \'parking\' ? \'<span class="pick-badge">★</span>\' : \'\'}'),
 ], 'app.js')
 (ROOT / 'exellssior' / 'index.html').write_text(html)
 (ROOT / 'exellssior' / 'app.js').write_text(js)
