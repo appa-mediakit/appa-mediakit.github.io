@@ -279,3 +279,11 @@ body.v2::before{display:none}
 .short .end{border-radius:48px 48px 0 0}
 @media (max-width:860px){.xq-nums,.xq-cards{grid-template-columns:1fr}.xq-card{min-height:240px}}
 .cn-cta{border:1.5px solid rgba(6,36,29,.55)}
+.xh-sub b{color:#fff;font-weight:600}
+.xh-l2{font-weight:200!important}
+.xh-cap{font-size:.9em!important;font-weight:600!important}
+/* portada de la corta: celular en lugar del mapa */
+.xh-phone{position:relative;display:grid;place-items:center;min-height:560px}
+.xh-phone .jr-ring{width:min(520px,40vw)}
+.xh-phone .phone{--pw:min(310px,24vw);position:relative;z-index:1;transform:rotate(-4deg)}
+@media (max-width:860px){.xh-phone{min-height:auto;padding:10px 0 20px}.xh-phone .phone{--pw:min(250px,62vw)}.xh-phone .jr-ring{width:80vw}}
