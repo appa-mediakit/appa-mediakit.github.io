@@ -287,3 +287,49 @@ body.v2::before{display:none}
 .xh-phone .jr-ring{width:min(520px,40vw)}
 .xh-phone .phone{--pw:min(310px,24vw);position:relative;z-index:1;transform:rotate(-4deg)}
 @media (max-width:860px){.xh-phone{min-height:auto;padding:10px 0 20px}.xh-phone .phone{--pw:min(250px,62vw)}.xh-phone .jr-ring{width:80vw}}
+
+/* ===== agencias ===== */
+.ag .xh-phone .float-chip{z-index:2}
+.ag-why,.ag-how{padding:12vh 0}
+.ag-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 max(24px,5vw)}
+.ag-card{position:relative;min-height:300px;display:flex;flex-direction:column;padding:30px;border-radius:40px;border:1px solid var(--hair);background:radial-gradient(120% 70% at 100% 0%,rgba(13,214,168,.14),transparent 60%),linear-gradient(180deg,#151918,#0e1110);transition:transform .35s,border-color .35s}
+.ag-card:hover{transform:translateY(-8px);border-color:var(--g)}
+.ag-card small{font-size:12px;letter-spacing:.2em;color:var(--g);font-weight:700}
+.ag-card b{margin-top:auto;font-size:clamp(24px,2.2vw,32px);font-weight:600;letter-spacing:-.02em;line-height:1.05;text-transform:uppercase}
+.ag-card p{margin-top:12px;font-size:15px;color:#cfd9d6;font-weight:300;line-height:1.55}
+.ag-where{display:grid;grid-template-columns:.8fr 1.2fr;gap:4vw;align-items:center;padding:10vh max(24px,5vw)}
+.ag-map{display:grid;place-items:center}
+.ag-map #mapCanvas{width:min(400px,34vw);height:auto;aspect-ratio:700/1100}
+.ag-regions{display:grid;grid-template-columns:1fr 1fr;gap:3vw;margin-top:30px}
+.ag-regions h3{font-size:22px;font-weight:600;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:14px}
+.ag-regions h3 small{display:block;font-size:13px;font-weight:400;text-transform:none;color:var(--mute);letter-spacing:0;margin-top:4px}
+.ag-regions ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.ag-regions li{font-size:14px;padding:9px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.ag-regions div:last-child li{border-color:var(--g);color:var(--g)}
+.ag-crit{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 max(24px,5vw) 24px}
+.ag-crit div{padding:22px 24px;border-radius:28px;border:1px solid var(--g);background:rgba(13,214,168,.06)}
+.ag-crit b{display:block;font-size:18px;font-weight:600;color:var(--g)}
+.ag-crit span{display:block;margin-top:6px;font-size:14px;color:#cfd9d6;font-weight:300}
+.ag-steps{list-style:none;margin:0 max(24px,5vw);padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative}
+.ag-steps::before{content:"";position:absolute;left:4%;right:4%;top:32px;height:1.5px;background:linear-gradient(90deg,var(--g),rgba(13,214,168,.2))}
+.ag-steps li{position:relative}
+.ag-steps span{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--g);color:#06241d;font-weight:800;font-size:20px;box-shadow:0 0 0 8px rgba(13,214,168,.12),0 0 30px rgba(13,214,168,.35)}
+.ag-steps b{display:block;margin-top:24px;font-size:clamp(22px,2vw,30px);font-weight:600;letter-spacing:-.02em;text-transform:uppercase}
+.ag-steps p{margin-top:8px;font-size:15px;color:#cfd9d6;font-weight:300;line-height:1.55}
+.ag .x-end-big{font-size:clamp(48px,8.6vw,150px)}
+.ag-contact{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.ag-contact b{display:block;font-size:22px}
+.ag-contact span{font-size:15px}
+.ag-mail{display:inline-flex;align-items:center;gap:14px;font-size:clamp(17px,1.5vw,22px);font-weight:700;padding:18px 28px;border-radius:999px;background:#06241d;color:var(--g);transition:all .25s}
+.ag-mail i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--g);color:#06241d;transition:transform .25s}
+.ag-mail:hover{box-shadow:0 14px 30px -10px rgba(6,36,29,.6)}
+.ag-mail:hover i{transform:translateX(4px)}
+@media (max-width:1100px){.ag-cards,.ag-crit{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){
+  .ag-cards,.ag-crit,.ag-regions,.ag-steps{grid-template-columns:1fr}
+  .ag-where{grid-template-columns:1fr}.ag-map #mapCanvas{width:min(260px,60vw)}
+  .ag-steps::before{display:none}.ag-card{min-height:220px}
+  .ag .xh-phone .float-chip{display:none}
+}
+.ag .x-reveal{font-size:clamp(34px,5.2vw,86px)}
+@media (max-width:560px){.x-cap{white-space:normal}}
