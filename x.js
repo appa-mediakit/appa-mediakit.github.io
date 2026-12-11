@@ -92,7 +92,7 @@
     // contorno simplificado (lon, lat)
     const AR = [[-65.7,-22.1],[-64.3,-22.8],[-62.8,-22.0],[-61.0,-23.4],[-59.0,-24.3],[-57.6,-25.3],[-54.6,-25.6],[-53.7,-26.2],[-54.2,-27.3],[-55.7,-28.2],[-56.4,-28.9],[-57.6,-30.2],[-57.9,-31.4],[-58.2,-33.1],[-58.5,-34.3],[-57.2,-35.4],[-56.7,-36.4],[-57.6,-38.2],[-59.6,-38.7],[-62.2,-38.8],[-62.4,-40.4],[-63.8,-41.1],[-65.1,-40.8],[-65.1,-41.9],[-63.6,-42.6],[-64.9,-43.1],[-65.3,-44.6],[-66.6,-45.1],[-67.5,-46.1],[-66.3,-47.4],[-65.9,-48.0],[-67.6,-49.0],[-68.9,-50.3],[-69.1,-51.6],[-68.4,-52.3],[-71.4,-52.0],[-72.3,-51.0],[-73.2,-50.0],[-72.6,-48.3],[-71.9,-46.8],[-71.7,-44.6],[-71.9,-43.4],[-71.7,-41.6],[-71.9,-40.1],[-71.1,-37.6],[-70.5,-35.9],[-70.0,-33.4],[-70.4,-31.2],[-69.5,-29.0],[-68.4,-27.0],[-68.6,-25.0],[-67.3,-23.6],[-66.9,-22.4]];
     const TF = [[-68.6,-52.6],[-68.6,-54.9],[-66.5,-55.0],[-65.2,-54.8],[-66.9,-53.8]];
-    const lon0 = -74.5, lon1 = -53, lat0 = -21.5, lat1 = -55.6;
+    const lon0 = -75, lon1 = -49.5, lat0 = -21.5, lat1 = -55.6;
     const X = lon => (lon - lon0) / (lon1 - lon0) * W, Y = lat => (lat - lat0) / (lat1 - lat0) * H;
     const path = poly => { const p = new Path2D(); poly.forEach(([a, b], i) => i ? p.lineTo(X(a), Y(b)) : p.moveTo(X(a), Y(b))); p.closePath(); return p; };
     const P1 = path(AR), P2 = path(TF);
@@ -118,7 +118,7 @@
           ctx.beginPath(); ctx.arc(x, y, 8 + pulse * 34, 0, 7); ctx.stroke();
           ctx.fillStyle = `rgba(13,214,168,${a})`; ctx.shadowColor = '#0DD6A8'; ctx.shadowBlur = 18;
           ctx.beginPath(); ctx.arc(x, y, i === 0 ? 11 : 7, 0, 7); ctx.fill(); ctx.shadowBlur = 0;
-          ctx.fillStyle = `rgba(255,255,255,${a})`; ctx.font = '600 24px Poppins, sans-serif';
+          ctx.fillStyle = `rgba(255,255,255,${a})`; ctx.font = `600 ${Math.round(Math.max(24, 12.5 * W / (cv.clientWidth || W)))}px Poppins, sans-serif`;
           const label = n.toUpperCase(), tw = ctx.measureText(label).width;
           ctx.fillText(label, side > 0 ? x + 20 : x - 20 - tw, y + (n === 'Córdoba' ? -14 : n === 'Rosario' ? 2 : 8));
         });

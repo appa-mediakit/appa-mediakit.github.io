@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261211144032">
-<link rel="stylesheet" href="x.css?v=20261211144032">
+<link rel="stylesheet" href="styles.css?v=20261211150232">
+<link rel="stylesheet" href="x.css?v=20261211150311">
 </head>
 <body class="v2">
 
@@ -42,14 +42,19 @@
   </div>
 </header>
 
-<!-- 1 · INTRO -->
-<section class="x-intro" id="inicio">
+<!-- 1 · PORTADA: la app de los shoppings de Argentina -->
+<section class="x-hero" id="inicio">
   <div class="x-glow" aria-hidden="true"></div>
-  <div class="x-intro-in">
-    <img class="x-logo" src="assets/img/logo-appa-white.png" alt="¡appa!">
-    <p class="x-kicker"><span class="dot"></span> Media Kit · ¡appa! ADS</p>
+  <div class="xh-in">
+    <div class="xh-copy">
+      <p class="x-kicker"><span class="dot"></span> Media Kit · ¡appa! ADS</p>
+      <h1 class="xh-title"><span class="xh-l1">La app de</span> <span class="xh-l2"><b data-to="17">17</b> shoppings</span> <span class="x-cap xh-cap">de Argentina</span></h1>
+      <p class="xh-sub">Una sola app que tus clientes usan antes, durante y después de cada visita. Y tu marca, en el medio.</p>
+      <div class="xh-ctas"><a href="#recorrido" class="xh-btn">Ver el recorrido</a><a href="#simulador" class="xh-btn xh-ghost">Probá tu marca</a></div>
+    </div>
+    <div class="xh-map"><canvas id="mapCanvas" width="700" height="1100" aria-label="Mapa de Argentina con los shoppings de ¡appa!"></canvas></div>
   </div>
-  <a class="x-scroll" href="#mision" aria-label="Bajar"><span></span></a>
+  <div class="xh-band"><span class="xh-band-t">Presentes en</span><div class="marquee x-marquee" aria-label="Shoppings"><div class="marquee-track" id="mallTrack"></div></div></div>
 </section>
 
 <!-- 2 · MISIÓN (texto que se revela palabra por palabra) -->
@@ -133,52 +138,26 @@
 </section>
 
 <!-- 7 · SEGMENTACIÓN -->
-<section class="sec sec-light" id="segmentacion">
-  <div class="wrap seg">
-    <div class="seg-copy">
-      <span class="eyebrow eyebrow-dark">Segmentación</span>
-      <h2>Cada mensaje, <span class="g">en el público correcto</span></h2>
-      <p>Segmentamos por perfil, intereses y comportamiento de compra para que tu marca llegue a quienes tienen más probabilidades de elegirla. Menos dispersión, más conversión.</p>
-      <div class="seg-lists">
-        <div>
-          <h4>¿Qué podemos segmentar?</h4>
-          <ul class="ticks">
-            <li>Edad y género</li><li>Cumpleaños</li><li>Intereses de compra</li><li>Marcas favoritas</li><li>Shopping visitado</li><li>Ticket promedio</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Canales disponibles</h4>
-          <ul class="ticks">
-            <li>Banner pop-up</li><li>Banners in-app</li><li>Notificación push</li><li>Mailing + redes</li><li>Banner perfil de shopping</li><li>Touch point parking</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="funnel-card">
-      <p class="funnel-t">Ejemplo de audiencia para una notificación push</p>
-      <div class="funnel" id="funnel">
-        <div class="fn" style="--w:100%"><span>Audiencia estimada</span><b>450k</b></div>
-        <div class="fn" style="--w:78%"><span>Género femenino</span><b>215k</b></div>
-        <div class="fn" style="--w:58%"><span>Entre 18 y 50 años</span><b>100k</b></div>
-        <div class="fn" style="--w:40%"><span>Shopping Alto Palermo</span><b>38k</b></div>
-        <div class="fn fn-last" style="--w:26%"><span>Categoría moda</span><b>16k</b></div>
-      </div>
-      <p class="funnel-n">Del total de la base al público exacto de tu marca.</p>
-    </div>
+<section class="x-seg" id="segmentacion">
+  <header class="x-head">
+    <p class="x-eyebrow">Segmentación</p>
+    <h2>Cada mensaje, <span class="x-cap">en el público correcto</span></h2>
+    <p>Segmentamos por perfil, intereses y comportamiento de compra para que tu marca llegue a quienes tienen más probabilidades de elegirla. Menos dispersión, más conversión.</p>
+  </header>
+  <div class="xs-funnel funnel" id="funnel">
+    <p class="xs-t">Ejemplo: audiencia de una notificación push</p>
+    <div class="fn" style="--w:100%"><span>Audiencia estimada</span><b>450k</b></div>
+    <div class="fn" style="--w:78%"><span>Género femenino</span><b>215k</b></div>
+    <div class="fn" style="--w:58%"><span>Entre 18 y 50 años</span><b>100k</b></div>
+    <div class="fn" style="--w:40%"><span>Shopping Alto Palermo</span><b>38k</b></div>
+    <div class="fn fn-last" style="--w:26%"><span>Categoría moda</span><b>16k</b></div>
+  </div>
+  <div class="xs-cols">
+    <div><h3>¿Qué podemos segmentar?</h3><ul class="xs-chips"><li>Edad y género</li><li>Cumpleaños</li><li>Intereses de compra</li><li>Marcas favoritas</li><li>Shopping visitado</li><li>Ticket promedio</li></ul></div>
+    <div><h3>Canales disponibles</h3><ul class="xs-chips xs-chips-g"><li>Banner pop-up</li><li>Banners in-app</li><li>Notificación push</li><li>Mailing + redes</li><li>Banner perfil de shopping</li><li>Touch point parking</li></ul></div>
   </div>
 </section>
 
-
-<!-- 8 · MAPA: 17 SHOPPINGS -->
-<section class="x-map" id="shoppings">
-  <div class="map-wrap"><canvas id="mapCanvas" width="700" height="1100" aria-label="Mapa de Argentina con los shoppings de ¡appa!"></canvas></div>
-  <div class="map-copy">
-    <h2 class="x-giant"><b data-to="17">0</b> <span>shoppings</span></h2>
-    <p>Presencia nacional: de Salta a Neuquén, de Mendoza a Buenos Aires. Una sola app, todos los shoppings.</p>
-    <ul class="map-list"><li>Buenos Aires</li><li>Rosario</li><li>Córdoba</li><li>Mendoza</li><li>Salta</li><li>Neuquén</li></ul>
-  </div>
-  <div class="marquee x-marquee" aria-label="Shoppings"><div class="marquee-track" id="mallTrack"></div></div>
-</section>
 
 <!-- 9 · SIMULADOR -->
 <section class="sec sec-sim" id="simulador">
@@ -380,7 +359,7 @@
 
 <div class="hidden-hero" hidden><div id="heroPhone"></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=20261211144032"></script>
-<script src="x.js?v=20261211144032"></script>
+<script src="app.js?v=20261211150232"></script>
+<script src="x.js?v=20261211150232"></script>
 </body>
 </html>

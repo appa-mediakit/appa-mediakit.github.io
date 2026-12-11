@@ -6,84 +6,75 @@
 <meta http-equiv="Cache-Control" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>¡appa! ADS · Resumen</title>
-<meta name="description" content="Resumen del Media Kit ¡appa! ADS: qué es ¡appa!, formatos, simulador y medidas de piezas.">
-<meta property="og:title" content="¡appa! ADS · Resumen">
-<meta property="og:description" content="Formatos, simulador y medidas para que tu marca se destaque en ¡appa!">
+<meta name="description" content="Media Kit ¡appa! ADS: tu marca en cada momento del recorrido de tus clientes por el shopping.">
+<meta property="og:title" content="¡appa! Media Kit">
+<meta property="og:description" content="Dale la vuelta al shopping: tu marca en cada momento del recorrido de tus clientes.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://appa-mediakit.github.io/resumen/">
 <meta property="og:image" content="https://appa-mediakit.github.io/assets/img/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0DD6A8">
+<meta name="theme-color" content="#0b0d0c">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612031316">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261211150232">
+<link rel="stylesheet" href="x.css?v=20261211150311">
 </head>
-<body class="short">
+<body class="v2 short">
+
+<div class="stars" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
-  <div class="wrap nav-in">
-    <a href="resumen/#inicio" class="nav-logo" aria-label="¡appa! inicio"><img src="assets/img/logo-appa-white.png" alt="¡appa!"></a>
-    <nav class="nav-links" aria-label="Secciones">
-      <a href="resumen/#que-es">Qué es ¡appa!</a>
-      <a href="resumen/#formatos">Formatos</a>
-      <a href="resumen/#simulador">Simulador</a>
-      <a href="resumen/#medidas">Medidas</a>
+  <div class="cn">
+    <a href="resumen/#inicio" class="cn-logo" aria-label="¡appa! inicio"><img src="assets/img/logo-appa-white.png" alt="¡appa!"></a>
+    <i class="cn-line"></i>
+    <nav class="cn-pills" aria-label="Secciones">
+      <a href="resumen/#que-es" data-sec="que-es">Qué es ¡appa!</a>
+      <a href="resumen/#formatos" data-sec="formatos">Formatos</a>
+      <a href="resumen/#simulador" data-sec="simulador">Simulador</a>
+      <a href="resumen/#medidas" data-sec="medidas">Medidas</a>
     </nav>
-    <a href="./#ecosistema" class="btn btn-green btn-sm">Ecosistema ¡appa!</a>
+    <i class="cn-line cn-line-2"></i>
+    <a href="./#ecosistema" class="cn-cta">Ecosistema ¡appa!</a>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="hero hero-short" id="inicio">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="wrap hero-in">
-    <div class="hero-copy">
-      <h1><img class="hero-logo" src="assets/img/logo-appa-white.png" alt="¡appa!"> <span>ADS</span></h1>
-      <p class="hero-lead">Mostrá tu marca a los clientes de <strong>17 shoppings</strong>, dentro de la app que usan en cada visita.</p>
-      <div class="hero-ctas">
-        <a href="resumen/#formatos" class="btn btn-green">Ver formatos</a>
-        <a href="resumen/#simulador" class="btn btn-ghost">Probar con mi pieza</a>
-      </div>
+<!-- 1 · PORTADA: la app de los shoppings de Argentina -->
+<section class="x-hero" id="inicio">
+  <div class="x-glow" aria-hidden="true"></div>
+  <div class="xh-in">
+    <div class="xh-copy">
+      <p class="x-kicker"><span class="dot"></span> Media Kit · ¡appa! ADS</p>
+      <h1 class="xh-title"><span class="xh-l1">La app de</span> <span class="xh-l2"><b data-to="17">17</b> shoppings</span> <span class="x-cap xh-cap">de Argentina</span></h1>
+      <p class="xh-sub">Una sola app que tus clientes usan antes, durante y después de cada visita. Y tu marca, en el medio.</p>
+      <div class="xh-ctas"><a href="resumen/#formatos" class="xh-btn">Ver formatos</a><a href="resumen/#simulador" class="xh-btn xh-ghost">Probá tu marca</a></div>
     </div>
-    <div class="hero-phone-wrap">
-      <div class="phone phone-hero" id="heroPhone"></div>
-      <div class="float-chip chip-a"><b>68.100</b> vistas mensuales por banner</div>
-      <div class="float-chip chip-b"><b>12%</b> de CTR en Pop-up</div>
-    </div>
+    <div class="xh-map"><canvas id="mapCanvas" width="700" height="1100" aria-label="Mapa de Argentina con los shoppings de ¡appa!"></canvas></div>
   </div>
+  <div class="xh-band"><span class="xh-band-t">Presentes en</span><div class="marquee x-marquee" aria-label="Shoppings"><div class="marquee-track" id="mallTrack"></div></div></div>
 </section>
-
 <!-- QUÉ ES ¡APPA! -->
-<section class="sec sec-dark" id="que-es">
-  <div class="wrap">
-    <div class="que">
-      <div class="sec-head">
-        <span class="eyebrow">Qué es ¡appa!</span>
-        <h2>La app de los <span class="g">shoppings</span></h2>
-        <p>Los clientes usan ¡appa! para encontrar descuentos y beneficios, pagar el estacionamiento, cargar sus compras y sumar puntos. Estamos en 17 shoppings de todo el país, y las marcas pueden comunicar dentro de la app, en notificaciones y por mail.</p>
-      </div>
-      <div class="stats stats-3">
-        <div class="stat"><b data-count="4.5" data-dec="1" data-suf=" M">4.5 M</b><span>Usuarios en base de datos</span></div>
-        <div class="stat"><b data-count="2" data-pre="+" data-suf="M">+2M</b><span>Usuarios activos</span></div>
-        <div class="stat"><b data-count="1300" data-pre="+" data-sep="1">+1.300</b><span>Marcas presentes</span></div>
-      </div>
-    </div>
-    <div class="malls">
-      <p class="malls-t">Presentes en <b>17 shoppings</b> de todo el país</p>
-      <div class="marquee" aria-label="Shoppings"><div class="marquee-track" id="mallTrack"></div></div>
-    </div>
+<section class="x-que" id="que-es">
+  <header class="x-head">
+    <p class="x-eyebrow">Qué es ¡appa!</p>
+    <h2>Una app, <span class="x-cap">todo el shopping</span></h2>
+    <p>Los clientes usan ¡appa! para encontrar descuentos y beneficios, pagar el estacionamiento, cargar sus compras y sumar puntos. Las marcas, para estar en cada uno de esos momentos.</p>
+  </header>
+  <div class="xq-nums"><div><b data-to="4.5" data-dec="1" data-suf="M">0</b><span>usuarios en base</span></div><div><b data-to="2" data-pre="+" data-suf="M">0</b><span>usuarios activos</span></div><div><b data-to="1300" data-pre="+" data-sep="1">0</b><span>marcas presentes</span></div></div>
+  <div class="xq-cards">
+    <a class="xq-card xq-g" href="resumen/#formatos"><small>01</small><b>¡appa! ADS</b><p>Tu marca en la app, en la notificación y en el mail. 9 formatos, segmentados.</p><span>Ver formatos →</span></a>
+    <a class="xq-card xq-o" href="./#gift"><small>02</small><b>¡appa! GIFT</b><p>La gift card digital multimarca que lleva nuevos clientes y recompras a tu local.</p><span>Conocer GIFT →</span></a>
+    <a class="xq-card xq-s" href="./#encuestas"><small>03</small><b>Encuestas + NPS</b><p>Conocé la opinión de tus clientes justo después de su compra, con resúmenes con IA.</p><span>Conocer encuestas →</span></a>
   </div>
 </section>
 
-<!-- FORMATOS / CASOS REALES -->
-<section class="sec sec-dark" id="formatos">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Formatos</span>
-      <h2>Formas de <span class="g">destacarte</span></h2>
-      <p>Dentro de la app, en el celular y en el mail. Cada formato, con una campaña real de marcas que ya están en ¡appa!</p>
+<!-- 6 · FORMATOS: carrusel grande -->
+<section class="x-formats" id="formatos">
+  <header class="x-head x-head-row">
+    <div>
+      <p class="x-eyebrow">Formatos</p>
+      <h2>Marcas que ya <span class="x-cap">se destacan</span></h2>
     </div>
     <div class="show-bar">
       <div class="show-filter" role="tablist" id="showFilter">
@@ -91,20 +82,17 @@
       </div>
       <div class="show-nav"><button id="showPrev" aria-label="Anterior">←</button><button id="showNext" aria-label="Siguiente">→</button></div>
     </div>
-  </div>
+  </header>
   <div class="show-rail" id="showRail"></div>
-  <div class="wrap">
-    <div class="mx">
-      <div class="mx-card mx-hl"><span class="mx-k">Pop-up</span><b>12%</b><p>de CTR: de cada 100 impresiones, 12 terminan en clic</p><small>1,23 exposiciones promedio por usuario</small></div>
-      <div class="mx-card"><span class="mx-k">Banner in-app</span><b>68.100</b><p>vistas mensuales promedio por banner</p></div>
-      <div class="mx-card"><span class="mx-k">Touch Point</span><b>~322K</b><p>impresiones potenciales por mes</p><small>~10.700 por día · todos los shoppings</small></div>
-      <div class="mx-card"><span class="mx-k">Notificación push</span><b>80%</b><p>de tasa de entrega: llega a 8 de cada 10 dispositivos</p></div>
-      <div class="mx-card"><span class="mx-k">Mailing</span><b>6,89%</b><p>de CTOR: de quienes abren el mail, ese porcentaje hace clic</p></div>
-    </div>
+  <div class="mx-strip">
+    <div><b>12%</b><span>CTR Pop-up</span></div>
+    <div><b>68.100</b><span>vistas/mes por banner</span></div>
+    <div><b>~322K</b><span>impresiones Touch Point</span></div>
+    <div><b>80%</b><span>entrega push</span></div>
+    <div><b>6,89%</b><span>CTOR mailing</span></div>
   </div>
 </section>
-
-<!-- SIMULADOR -->
+<!-- 9 · SIMULADOR -->
 <section class="sec sec-sim" id="simulador">
   <div class="wrap">
     <div class="sec-head">
@@ -146,8 +134,7 @@
     </div>
   </div>
 </section>
-
-<!-- MEDIDAS -->
+<!-- 10 · MEDIDAS -->
 <section class="sec sec-mint" id="medidas">
   <div class="wrap">
     <div class="sec-head sec-head-dark">
@@ -167,7 +154,6 @@
     </div>
   </div>
 </section>
-
 <!-- CIERRE -->
 <section class="end" id="contacto">
   <div class="end-glow" aria-hidden="true"></div>
@@ -190,14 +176,9 @@
 })();
 </script>
 
-<footer class="foot">
-  <div class="wrap foot-in">
-    <img src="assets/img/logo-appa-white.png" alt="¡appa!">
-    <span>Media Kit ¡appa! ADS · Dale la vuelta al shopping</span>
-  </div>
-</footer>
-
+<div class="hidden-hero" hidden><div id="heroPhone"></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.js?v=202612031316"></script>
+<script src="app.js?v=20261211150232"></script>
+<script src="x.js?v=20261211150232"></script>
 </body>
 </html>
