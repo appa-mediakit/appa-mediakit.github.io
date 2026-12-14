@@ -34,7 +34,7 @@
     { key: 'parking', tab: 'Touch Point', name: 'Parking Banner · Touch Point', where: 'In-app · parking exit', w: 694, h: 870,
       demo: 'assets/creas/lidherma-tp.jpg', brand: 'Lidherma', comm: 'Sold exclusively by ¡appa!',
       desc: 'Shows on the “Thanks for your visit!” screen, right after the user pays for parking. It taps into high user traffic and drives a high conversion rate.',
-      kpis: [['~322,000', 'potential impressions per month'], ['~10,700', 'impressions per day'], ['All', 'malls operated with ¡appa!']] },
+      kpis: [['880,000', 'views across all malls with ¡appa!']] },
     { key: 'push', tab: 'Push Notification', name: 'Push Notification', where: 'Outside the app · phone screen', w: 0, h: 0, text: true,
       desc: 'Lands straight on the phone screen, even when the app is closed. Sent to micro-targeted audiences: up to 30 characters of title and 90 of message.',
       kpis: [['80%', 'delivery rate to devices'], ['450k → 16k', 'tailored targeting']] },
